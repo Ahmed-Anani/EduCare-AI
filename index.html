@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة التربية الخاصة الذكية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header-container">
+            <div class="header-brand">
+                <div class="logo-icon-custom">
+                </div>
+                <div>
+                    <h1 class="brand-title">منصة التربية الخاصة الذكية</h1>
+                    <p class="brand-subtitle">نحو مستقبل أفضل لأبنائنا</p>
+                </div>
+            </div>
+
+            <nav class="header-nav">
+                <div class="nav-item active">
+                    <i data-lucide="home"></i>
+                    <span>الرئيسية</span>
+                </div>
+                <div class="nav-item">
+                    <i data-lucide="bar-chart-2"></i>
+                    <span>تحليل الحالات</span>
+                </div>
+                <div class="nav-item">
+                    <i data-lucide="clipboard-check"></i>
+                    <span>مقياس الذكاء</span>
+                </div>
+                <div class="nav-item">
+                    <i data-lucide="file-heart"></i>
+                    <span>الخطط العلاجية</span>
+                </div>
+                <div class="nav-item">
+                    <i data-lucide="brain"></i>
+                    <span>برامج تنمية المهارات</span>
+                </div>
+                <div class="nav-item">
+                    <i data-lucide="book-marked"></i>
+                    <span>مكتبة التربية الخاصة</span>
+                </div>
+                <div class="nav-item">
+                    <i data-lucide="bot"></i>
+                    <span>الشات بوت الذكي</span>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <div class="notification-bell">
+                    <i data-lucide="bell" color="var(--secondary-color)"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <span class="user-name">أ. أحمد محمد</span>
+                        <span class="user-role">أخصائي تخاطب</span>
+                    </div>
+                    <div class="user-avatar">
+                        <i data-lucide="circle-user" style="width: 40px; height: 40px; color: var(--primary-color);"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="main-layout-wrapper">
+            <!-- Left Sidebar -->
+            <aside class="left-sidebar">
+                <div class="sidebar-header">
+                    <i data-lucide="users" style="width: 20px; height: 20px;"></i>
+                    <span>الفئات المستهدفة</span>
+                </div>
+
+                <div class="categories-list">
+                    <div class="category-item">
+                        <div class="category-icon" style="background-color: var(--category-autism)">
+                            <i data-lucide="puzzle" style="color: white;"></i>
+                        </div>
+                        <span class="category-name">أطفال التوحد</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon" style="background-color: var(--category-down)">
+                            <i data-lucide="ribbon" style="color: white;"></i>
+                        </div>
+                        <span class="category-name">متلازمة داون</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon" style="background-color: var(--category-learning)">
+                            <i data-lucide="book-open" style="color: white;"></i>
+                        </div>
+                        <span class="category-name">صعوبات التعلم</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon" style="background-color: var(--category-mental)">
+                            <i data-lucide="brain" style="color: white;"></i>
+                        </div>
+                        <span class="category-name">تأخر النمو العقلي</span>
+                    </div>
+
+                    <!-- Expandable -->
+                    <div class="category-item expandable" id="speech-category">
+                        <div class="category-icon" style="background-color: var(--category-speech)">
+                            <i data-lucide="message-circle" style="color: white;"></i>
+                        </div>
+                        <span class="category-name">اضطرابات النطق والكلام</span>
+                        <i data-lucide="chevron-up" id="speech-chevron"></i>
+                    </div>
+                    
+                    <div class="sub-categories" id="speech-sub">
+                        <div class="sub-category-item"><div class="bullet"></div>تأخر الكلام</div>
+                        <div class="sub-category-item"><div class="bullet"></div>التلعثم (التأتأة)</div>
+                        <div class="sub-category-item"><div class="bullet"></div>الإبدال</div>
+                        <div class="sub-category-item"><div class="bullet"></div>التشويه</div>
+                        <div class="sub-category-item"><div class="bullet"></div>الخنف</div>
+                        <div class="sub-category-item"><div class="bullet"></div>لدغات مختلفة</div>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary add-case-btn">
+                    <i data-lucide="plus"></i>
+                    إضافة حالة جديدة
+                </button>
+            </aside>
+            
+            <!-- Main Content -->
+            <main class="dashboard-scroll-area">
+                <div class="dashboard-grid">
+                    
+                    <!-- Case Analysis Input -->
+                    <section class="section-case-input glass-card">
+                        <div class="section-header">
+                            <i data-lucide="activity" style="color: var(--primary-color);"></i>
+                            <h2>تحليل الحالة</h2>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>وصف الحالة</label>
+                            <div class="input-with-icon">
+                                <i data-lucide="pen-line"></i>
+                                <textarea placeholder="أدخل وصف الحالة بالتفصيل..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>العمر الزمني</label>
+                            <div class="input-with-icon">
+                                <i data-lucide="calendar"></i>
+                                <input type="text" placeholder="مثال: 7 سنوات و 4 أشهر">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>التاريخ المرضي</label>
+                            <div class="input-with-icon">
+                                <i data-lucide="file-text"></i>
+                                <textarea placeholder="أدخل التاريخ المرضي والحالة الصحية..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>رفع ملفات وتقارير (اختياري)</label>
+                            <input type="file" id="file-upload-input" multiple style="display: none;" accept="image/*,.pdf,.doc,.docx" />
+                            <div class="upload-box" id="upload-box">
+                                <i data-lucide="cloud-upload" style="width: 32px; height: 32px; color: var(--primary-color);"></i>
+                                <p id="upload-text">اسحب الملفات هنا أو اضغط لرفع الملفات</p>
+                                <span id="upload-subtext">صور - تقارير - طبية</span>
+                            </div>
+                            <div id="file-list" style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem;"></div>
+                        </div>
+
+                        <button class="btn btn-primary w-100 mt-2" id="analyze-btn">
+                            <i data-lucide="settings" class="mr-2" id="analyze-btn-icon"></i>
+                            <span id="analyze-btn-text">تحليل الحالة</span>
+                        </button>
+                    </section>
+
+                    <!-- Case Analysis Results -->
+                    <section class="section-case-results glass-card" id="results-section" style="display: none;">
+                        <h2 class="text-center mb-4 text-primary">نتائج تحليل الحالة</h2>
+                        
+                        <div class="results-grid">
+                            <div class="result-card primary-bg">
+                                <div class="icon-wrapper bg-white"><i data-lucide="activity" style="color: var(--success-color);"></i></div>
+                                <div>
+                                    <h4>التشخيص المبدئي</h4>
+                                    <p class="text-success">اضطراب طيف التوحد (متوسط الشدة)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="brain-image-container">
+                                <div class="brain-circle">
+                                    <i data-lucide="brain-circuit" style="width: 64px; height: 64px; color: var(--primary-color);"></i>
+                                    <div class="check-badge"><i data-lucide="check-circle-2" style="width: 32px; height: 32px; color: var(--success-color); fill: white;"></i></div>
+                                </div>
+                            </div>
+
+                            <div class="result-card primary-bg">
+                                <div class="icon-wrapper bg-white"><i data-lucide="settings" style="color: var(--primary-color);"></i></div>
+                                <div>
+                                    <h4>الفئة المستهدفة</h4>
+                                    <p class="text-primary-dark">أطفال التوحد</p>
+                                </div>
+                            </div>
+
+                            <div class="result-card primary-bg">
+                                <div class="icon-wrapper bg-white"><i data-lucide="brain-circuit" style="color: var(--category-mental);"></i></div>
+                                <div>
+                                    <h4>العمر العقلي المتوقع</h4>
+                                    <p class="text-primary-dark">5 سنوات و 2 شهر</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sw-container mt-4">
+                            <div class="sw-card">
+                                <h4 class="text-success text-center">نقاط القوة</h4>
+                                <ul>
+                                    <li>الذاكرة البصرية جيدة</li>
+                                    <li>الاهتمام بالتفاصيل</li>
+                                    <li>استجابة جيدة للروتين</li>
+                                </ul>
+                            </div>
+                            <div class="sw-card">
+                                <h4 class="text-danger text-center">نقاط الضعف</h4>
+                                <ul>
+                                    <li>التواصل اللفظي</li>
+                                    <li>التفاعل الاجتماعي</li>
+                                    <li>التركيز لفترات طويلة</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="action-cards mt-4">
+                            <div class="action-card">
+                                <div class="action-content">
+                                    <h4>الخطة العلاجية المقترحة</h4>
+                                    <p>خطة علاجية مخصصة للحالة تشمل (التواصل - السلوك - المهارات الحياتية)</p>
+                                    <button class="btn btn-outline btn-sm" id="open-plan-btn">عرض الخطة العلاجية</button>
+                                </div>
+                                <i data-lucide="file-text" style="width: 48px; height: 48px; color: var(--primary-color); opacity: 0.2;"></i>
+                            </div>
+                            <div class="action-card">
+                                <div class="action-content">
+                                    <h4>المراجع</h4>
+                                    <p>مراجع مصرية وأجنبية معتمدة</p>
+                                    <button class="btn btn-outline btn-sm" id="open-refs-btn">عرض المراجع</button>
+                                </div>
+                                <i data-lucide="book-open" style="width: 48px; height: 48px; color: var(--primary-color); opacity: 0.2;"></i>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- IQ Test -->
+                    <section class="section-iq-test glass-card">
+                        <div class="section-header justify-center">
+                        <i data-lucide="brain-circuit" style="color: var(--category-mental);"></i>
+                        <h2>مقياس الذكاء</h2>
+                        </div>
+                        <div class="iq-content text-center mt-3">
+                        <h3 class="mb-2">ستانفورد بينيه</h3>
+                        <p class="mb-3 font-bold">الصورة الخامسة</p>
+                        <ul class="text-right mb-4 pr-4">
+                            <li>تطبيق المقياس</li>
+                            <li>حساب العمر العقلي</li>
+                            <li>حساب نسبة الذكاء (IQ)</li>
+                            <li>تقرير تفصيلي جاهز</li>
+                        </ul>
+                        <button class="btn btn-primary w-100" id="open-iq-btn">بدء التطبيق</button>
+                        </div>
+                    </section>
+
+                    <!-- Activities Library -->
+                    <section class="section-activities glass-card">
+                        <div class="section-header justify-center">
+                        <i data-lucide="puzzle" style="color: var(--primary-color);"></i>
+                        <h2>مكتبة الأنشطة والاختبارات</h2>
+                        </div>
+                        <div class="activities-grid mt-3">
+                        <div class="activity-item"><div class="icon-box" style="background: #ffe4e6;">🦁</div><span>الحيوانات</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #e0f2fe;">🦅</div><span>الطيور</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #dcfce7;">🐟</div><span>الأسماك</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #fef3c7;">👨‍⚕️</div><span>المهن</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #fce7f3;">👕</div><span>الملابس</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #fee2e2;">🚗</div><span>المواصلات</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #ffedd5;">✏️</div><span>المقارنات</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #e0e7ff;">🔺</div><span>الأشكال</span></div>
+                        <div class="activity-item"><div class="icon-box" style="background: #fae8ff;">🧩</div><span>البازل</span></div>
+                        </div>
+                        <button class="btn btn-outline w-100 mt-4 btn-sm text-primary border-primary" id="open-all-activities-btn">عرض جميع الأنشطة</button>
+                    </section>
+
+                    <!-- Skills Programs -->
+                    <section class="section-skills glass-card">
+                        <div class="section-header justify-center">
+                        <i data-lucide="activity" style="color: var(--primary-color);"></i>
+                        <h2>برامج تنمية المهارات</h2>
+                        </div>
+                        <div class="skills-list mt-3">
+                        <div class="skill-item"><span>مهارات التواصل والتفاعل</span><i data-lucide="activity" style="color: var(--primary-color);"></i></div>
+                        <div class="skill-item"><span>مهارات اللغة والكلام</span><i data-lucide="settings" style="color: var(--primary-color);"></i></div>
+                        <div class="skill-item"><span>المهارات الأكاديمية</span><i data-lucide="book-open" style="color: var(--primary-color);"></i></div>
+                        <div class="skill-item"><span>المهارات الحياتية</span><i data-lucide="check-square" style="color: var(--primary-color);"></i></div>
+                        <div class="skill-item"><span>المهارات الحركية</span><i data-lucide="presentation" style="color: var(--primary-color);"></i></div>
+                        <div class="skill-item"><span>برامج تعديل السلوك</span><i data-lucide="stethoscope" style="color: var(--primary-color);"></i></div>
+                        </div>
+                        <button class="btn btn-outline w-100 mt-4 btn-sm text-primary border-primary" id="open-all-skills-btn">عرض جميع البرامج</button>
+                    </section>
+
+                    <!-- Special Ed Library -->
+                    <section class="section-library glass-card">
+                        <div class="section-header justify-center">
+                        <i data-lucide="bookmark" style="color: var(--primary-color);"></i>
+                        <h2>مكتبة التربية الخاصة</h2>
+                        </div>
+                        <div class="library-list mt-3">
+                        <div class="lib-item"><i data-lucide="file-text" style="color: var(--primary-color);"></i><span>كتب ومراجع PDF</span></div>
+                        <div class="lib-item"><i data-lucide="file-text" style="color: var(--primary-color);"></i><span>خطط علاجية جاهزة</span></div>
+                        <div class="lib-item"><i data-lucide="check-square" style="color: var(--primary-color);"></i><span>برامج تدريبية متكاملة</span></div>
+                        <div class="lib-item"><i data-lucide="file-text" style="color: var(--primary-color);"></i><span>نماذج تقييم ومقاييس</span></div>
+                        <div class="lib-item"><i data-lucide="file-text" style="color: var(--primary-color);"></i><span>دراسات حالة لكل فئة</span></div>
+                        </div>
+                        <button class="btn btn-outline w-100 mt-4 btn-sm text-primary border-primary" id="open-all-library-btn">عرض المكتبة</button>
+                    </section>
+                </div>
+            </main>
+            
+            <!-- Right Sidebar -->
+            <aside class="right-sidebar">
+                <div class="chatbot-header">
+                    <div class="bot-avatar-container">
+                        <div class="bot-avatar">
+                            <i data-lucide="bot" style="width: 32px; height: 32px; color: white;"></i>
+                        </div>
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="chatbot-title">
+                        <h3>الشات بوت الذكي</h3>
+                        <p>مساعدك المتخصص في التربية</p>
+                    </div>
+                </div>
+
+                <div class="chat-history" id="chat-history">
+                    <div class="chatbot-greeting">
+                        <div class="greeting-bubble">
+                            <p>مرحباً بك 👋</p>
+                            <p>كيف يمكنني مساعدتك اليوم؟</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions" id="quick-actions">
+                        <button class="quick-action-btn btn-outline">
+                            <i data-lucide="brain-circuit"></i> تحليل حالة جديدة
+                        </button>
+                        <button class="quick-action-btn btn-outline">
+                            <i data-lucide="stethoscope"></i> استفسار عن خطة علاجية
+                        </button>
+                        <button class="quick-action-btn btn-outline">
+                            <i data-lucide="activity"></i> أنشطة وتنمية مهارات
+                        </button>
+                        <button class="quick-action-btn btn-outline">
+                            <i data-lucide="line-chart"></i> مقياس ذكاء ستانفورد بينيه
+                        </button>
+                        <button class="quick-action-btn btn-outline">
+                            <i data-lucide="book-open"></i> مراجع ودراسات
+                        </button>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <input type="text" placeholder="اكتب رسالتك هنا..." class="chat-input" />
+                    <button class="send-btn">
+                        <i data-lucide="send-horizontal" style="color: white;"></i>
+                    </button>
+                </div>
+            </aside>
+        </div>
+    </div>
+    
+    <!-- IQ Modal -->
+    <div class="modal-overlay" id="iq-modal" style="display: none;">
+        <div class="modal-content glass-card animate-fade-in" style="width: 500px; max-width: 95%;">
+            <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 1.5rem;">
+                <h3 style="margin: 0; color: var(--primary-color);">حساب نسبة الذكاء (ستانفورد بينيه)</h3>
+                <button class="close-btn" id="close-iq-modal" style="background: none; border: none; cursor: pointer; color: var(--gray-text);">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body" style="width: 100%; text-align: right;">
+                <div class="form-group">
+                    <label>العمر الزمني (بالشهور)</label>
+                    <div class="input-with-icon">
+                        <i data-lucide="calendar"></i>
+                        <input type="number" id="iq-chrono-age" placeholder="مثال: 84 (تعادل 7 سنوات)">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>العمر العقلي (بالشهور)</label>
+                    <div class="input-with-icon">
+                        <i data-lucide="brain"></i>
+                        <input type="number" id="iq-mental-age" placeholder="مثال: 72 (تعادل 6 سنوات)">
+                    </div>
+                </div>
+                
+                <div id="iq-result-container" style="display: none; margin-top: 1.5rem; text-align: center; padding: 1rem; background-color: var(--primary-light); border-radius: 12px;">
+                    <h4 style="margin-bottom: 0.5rem; color: var(--secondary-color);">نسبة الذكاء (IQ)</h4>
+                    <div id="iq-score" style="font-size: 2.5rem; font-weight: 800; color: var(--primary-color);">--</div>
+                    <p id="iq-category" style="margin-top: 0.5rem; font-weight: 600; color: var(--success-color);">--</p>
+                </div>
+            </div>
+            
+            <div class="modal-actions" style="margin-top: 2rem;">
+                <button class="btn btn-primary w-100" id="calculate-iq-btn">
+                    <i data-lucide="calculator" class="mr-2"></i> حساب النتيجة
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Activities Modal -->
+    <div class="modal-overlay" id="activity-modal" style="display: none;">
+        <div class="modal-content glass-card animate-fade-in" style="width: 600px; max-width: 95%;">
+            <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 1.5rem;">
+                <h3 style="margin: 0; color: var(--primary-color);" id="activity-modal-title">نشاط</h3>
+                <button class="close-btn" id="close-activity-modal" style="background: none; border: none; cursor: pointer; color: var(--gray-text);">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body" style="width: 100%; text-align: center;">
+                <div id="activity-modal-content" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                    <!-- Content will be generated dynamically -->
+                </div>
+            </div>
+            
+            <div class="modal-actions" style="margin-top: 2rem;">
+                <button class="btn btn-outline w-100" id="close-activity-btn-bottom">إغلاق</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Treatment Plan Modal -->
+    <div class="modal-overlay" id="plan-modal" style="display: none;">
+        <div class="modal-content glass-card animate-fade-in" style="width: 800px; max-width: 95%;">
+            <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+                <h3 style="margin: 0; color: var(--primary-color);">الخطة العلاجية الفردية (IEP)</h3>
+                <button class="close-btn" id="close-plan-modal" style="background: none; border: none; cursor: pointer; color: var(--gray-text);">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body" style="width: 100%; text-align: right; max-height: 60vh; overflow-y: auto; padding-right: 0.5rem;">
+                
+                <div style="background-color: var(--primary-light); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <h4 style="color: var(--secondary-color); margin-bottom: 0.5rem;">البيانات الأساسية:</h4>
+                    <div style="display: flex; flex-wrap: wrap; gap: 2rem; font-size: 0.9rem;">
+                        <div><strong>التشخيص:</strong> اضطراب طيف التوحد (متوسط)</div>
+                        <div><strong>العمر الزمني:</strong> 7 سنوات و 4 أشهر</div>
+                        <div><strong>العمر العقلي:</strong> 5 سنوات و 2 شهر</div>
+                    </div>
+                </div>
+
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; border-right: 4px solid var(--primary-color); padding-right: 0.5rem;">1. مجال التواصل واللغة</h4>
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 2rem; font-size: 0.9rem;">
+                    <thead>
+                        <tr style="background-color: #f8fafc; text-align: right;">
+                            <th style="padding: 0.75rem; border: 1px solid var(--border-color);">الهدف طويل المدى</th>
+                            <th style="padding: 0.75rem; border: 1px solid var(--border-color);">الأهداف قصيرة المدى</th>
+                            <th style="padding: 0.75rem; border: 1px solid var(--border-color);">الاستراتيجية / الأداة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 0.75rem; border: 1px solid var(--border-color);">أن يعبر الطفل عن احتياجاته الأساسية بجملة من 3 كلمات</td>
+                            <td style="padding: 0.75rem; border: 1px solid var(--border-color);">
+                                <ul style="margin:0; padding-right: 1.2rem;">
+                                    <li>أن يطلب الطعام والشراب مستخدماً (أنا أريد...)</li>
+                                    <li>أن يسمي 10 أشياء من بيئته المحيطة</li>
+                                </ul>
+                            </td>
+                            <td style="padding: 0.75rem; border: 1px solid var(--border-color);">استخدام نظام بيكس (PECS)، النمذجة اللفظية</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem; border-right: 4px solid var(--primary-color); padding-right: 0.5rem;">2. مجال السلوك والتفاعل الاجتماعي</h4>
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 2rem; font-size: 0.9rem;">
+                    <thead>
+                        <tr style="background-color: #f8fafc; text-align: right;">
+                            <th style="padding: 0.75rem; border: 1px solid var(--border-color);">الهدف طويل المدى</th>
+                            <th style="padding: 0.75rem; border: 1px solid var(--border-color);">الأهداف قصيرة المدى</th>
+                            <th style="padding: 0.75rem; border: 1px solid var(--border-color);">الاستراتيجية / الأداة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 0.75rem; border: 1px solid var(--border-color);">أن يشارك الطفل في اللعب الجماعي مع أقرانه لمدة 10 دقائق</td>
+                            <td style="padding: 0.75rem; border: 1px solid var(--border-color);">
+                                <ul style="margin:0; padding-right: 1.2rem;">
+                                    <li>أن يحافظ على التواصل البصري لمدة 5 ثوانٍ عند النداء</li>
+                                    <li>أن يتبادل الأدوار في لعبة بسيطة</li>
+                                </ul>
+                            </td>
+                            <td style="padding: 0.75rem; border: 1px solid var(--border-color);">التعزيز الإيجابي (جدول الرموز)، القصص الاجتماعية</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+            
+            <div class="modal-actions" style="margin-top: 2rem;">
+                <button class="btn btn-primary w-100" style="flex: 2;" onclick="window.print()"><i data-lucide="printer" class="mr-2"></i> طباعة الخطة</button>
+                <button class="btn btn-outline" id="close-plan-btn-bottom" style="flex: 1;">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Modal -->
+    <div class="modal-overlay" id="skills-modal" style="display: none;">
+        <div class="modal-content glass-card animate-fade-in" style="width: 600px; max-width: 95%;">
+            <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+                <h3 style="margin: 0; color: var(--primary-color); display: flex; align-items: center; gap: 0.5rem;" id="skills-modal-title">برنامج تنمية المهارات</h3>
+                <button class="close-btn" id="close-skills-modal" style="background: none; border: none; cursor: pointer; color: var(--gray-text);">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body" style="width: 100%; text-align: right;">
+                <div id="skills-modal-content" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <!-- Content will be generated dynamically -->
+                </div>
+            </div>
+            
+            <div class="modal-actions" style="margin-top: 2rem;">
+                <button class="btn btn-outline w-100" id="close-skills-btn-bottom">تم</button>
+            </div>
+        </div>
+    </div>
+    <!-- Library Modal -->
+    <div class="modal-overlay" id="library-modal" style="display: none;">
+        <div class="modal-content glass-card animate-fade-in" style="width: 700px; max-width: 95%;">
+            <div class="modal-header" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+                <h3 style="margin: 0; color: var(--primary-color); display: flex; align-items: center; gap: 0.5rem;" id="library-modal-title">المكتبة</h3>
+                <button class="close-btn" id="close-library-modal" style="background: none; border: none; cursor: pointer; color: var(--gray-text);">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body" style="width: 100%; text-align: right; max-height: 50vh; overflow-y: auto; padding-right: 0.5rem;">
+                <div id="library-modal-content" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <!-- Content will be generated dynamically -->
+                </div>
+            </div>
+            
+            <div class="modal-actions" style="margin-top: 2rem;">
+                <button class="btn btn-outline w-100" id="close-library-btn-bottom">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js"></script>
+</body>
+</html>
